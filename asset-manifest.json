@@ -1,0 +1,22 @@
+{
+  "files": {
+    "main.css": "/Take-home-assignment/static/css/main.44305851.chunk.css",
+    "main.js": "/Take-home-assignment/static/js/main.bf9f4977.chunk.js",
+    "main.js.map": "/Take-home-assignment/static/js/main.bf9f4977.chunk.js.map",
+    "runtime-main.js": "/Take-home-assignment/static/js/runtime-main.cd489a66.js",
+    "runtime-main.js.map": "/Take-home-assignment/static/js/runtime-main.cd489a66.js.map",
+    "static/js/2.2e763393.chunk.js": "/Take-home-assignment/static/js/2.2e763393.chunk.js",
+    "static/js/2.2e763393.chunk.js.map": "/Take-home-assignment/static/js/2.2e763393.chunk.js.map",
+    "index.html": "/Take-home-assignment/index.html",
+    "precache-manifest.93c82f6e49f90412790b7753fe0a5d88.js": "/Take-home-assignment/precache-manifest.93c82f6e49f90412790b7753fe0a5d88.js",
+    "service-worker.js": "/Take-home-assignment/service-worker.js",
+    "static/css/main.44305851.chunk.css.map": "/Take-home-assignment/static/css/main.44305851.chunk.css.map",
+    "static/js/2.2e763393.chunk.js.LICENSE.txt": "/Take-home-assignment/static/js/2.2e763393.chunk.js.LICENSE.txt"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.cd489a66.js",
+    "static/js/2.2e763393.chunk.js",
+    "static/css/main.44305851.chunk.css",
+    "static/js/main.bf9f4977.chunk.js"
+  ]
+}
