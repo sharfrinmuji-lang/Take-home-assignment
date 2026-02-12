@@ -1,0 +1,47 @@
+.row {
+    margin-left: 20px;
+    color: white;
+    margin-bottom: 40px;
+}
+
+.row-title {
+    margin-left: 20px;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.row-posters {
+    display: flex;
+    overflow-y: hidden;
+    overflow-x: scroll;
+    padding: 20px;
+    gap: 15px;
+    /* Spacing between cards */
+    scroll-behavior: smooth;
+}
+
+/* Hide scrollbar for Chrome, Safari and Opera */
+.row-posters::-webkit-scrollbar {
+    display: none;
+}
+
+/* Hide scrollbar for IE, Edge and Firefox */
+.row-posters {
+    -ms-overflow-style: none;
+    /* IE and Edge */
+    scrollbar-width: none;
+    /* Firefox */
+}
+
+.row-poster-container {
+    /* Constant width for cards in a row */
+    min-width: 200px;
+    transition: transform 450ms;
+}
+
+.row-poster-container:hover {
+    transform: scale(1.08);
+    /* Scale entire container slightly */
+    z-index: 100;
+}

@@ -1,0 +1,165 @@
+:root {
+  --font-primary: 'Inter', sans-serif;
+  --color-bg: #141414;
+  --color-text-primary: #ffffff;
+  --color-text-secondary: #b3b3b3;
+  --color-accent: #e50914;
+  /* Netflix Red */
+  --color-card-bg: #1f1f1f;
+  --color-card-hover: #2f2f2f;
+
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.5);
+
+  --radius-md: 4px;
+  /* Sharper corners for Netflix feel */
+  --header-height: 68px;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-primary);
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Glassmorphism Utility */
+.glass {
+  background: rgba(20, 20, 20, 0.5);
+  /* Semi-transparent black */
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.App-header {
+  height: var(--header-height);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4%;
+  position: fixed;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  transition: background-color 0.3s;
+  box-sizing: border-box;
+}
+
+/* BRAND TITLE - REPLACES LOGO */
+/* BRAND TITLE - REPLACES LOGO */
+.brand-title {
+  color: #e50914;
+  /* Netflix Red */
+  font-family: 'Bebas Neue', cursive;
+  /* Cinematic Font */
+  font-size: 3rem;
+  /* Larger */
+  font-weight: 400;
+  /* Bebas is bold by default */
+  margin: 0;
+  cursor: pointer;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.8);
+  margin-right: 25px;
+  padding-top: 5px;
+}
+
+h1,
+h2,
+h3 {
+  font-family: 'Bebas Neue', sans-serif;
+  letter-spacing: 1px;
+}
+
+h1 {
+  font-size: 4rem;
+}
+
+h2 {
+  font-size: 2rem;
+}
+
+h3 {
+  font-size: 1.5rem;
+}
+
+.nav-links {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-link {
+  color: #e5e5e5;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.2s;
+  cursor: pointer;
+}
+
+.nav-link:hover {
+  color: #b3b3b3;
+}
+
+.nav-link.active {
+  color: white;
+  font-weight: 700;
+  border-bottom: 2px solid #e50914;
+  /* Netflix red underline */
+  padding-bottom: 5px;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  box-sizing: border-box;
+  padding-top: var(--header-height);
+  /* Offset fixed header */
+}
+
+/* Search Input */
+.search-container {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  /* Push to right near nav */
+  margin-right: 20px;
+}
+
+.search-input {
+  background-color: rgba(0, 0, 0, 0.75);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: white;
+  padding: 8px 12px 8px 35px;
+  /* Padding left for icon */
+  border-radius: 4px;
+  outline: none;
+  font-size: 0.9rem;
+  width: 200px;
+  transition: width 0.3s ease, border-color 0.3s;
+  /* Simple search icon SVG encoded */
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="white" class="bi bi-search" viewBox="0 0 16 16"><path d="M11.742 10.344a6.5 6.5 0 1 0-1.397 1.398h-.001c.03.04.062.078.098.115l3.85 3.85a1 1 0 0 0 1.415-1.414l-3.85-3.85a1.007 1.007 0 0 0-.115-.1zM12 6.5a5.5 5.5 0 1 1-11 0 5.5 5.5 0 0 1 11 0z"/></svg>');
+  background-repeat: no-repeat;
+  background-position: 10px center;
+}
+
+.search-input:focus {
+  width: 280px;
+  /* Expand on focus */
+  background-color: black;
+  border-color: white;
+}
+
+.search-input::placeholder {
+  color: #aaa;
+}
